@@ -1,0 +1,50 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+
+  scroll-behavior: smooth;
+
+}
+
+body {
+
+  margin: 0;
+
+  background: linear-gradient(135deg,
+      #EEF2FF,
+      #F5F3FF);
+
+  font-family:
+    Inter,
+    system-ui,
+    sans-serif;
+
+  min-height: 100vh;
+
+  color: var(--text);
+
+}
+
+a {
+
+  text-decoration: none;
+
+}
+
+button {
+
+  transition: .25s;
+
+}
+
+.card {
+
+  border: none;
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow);
+
+}
